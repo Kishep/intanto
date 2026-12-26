@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light;
+  --ink: #1c1b1a;
+  --yellow: #ffc933;
+  --red: #ff5d47;
+  --wobbly: 255px 18px 225px 18px / 18px 225px 18px 255px;
+  --body: 'Patrick Hand', 'Comic Sans MS', cursive;
+  --title: 'Caveat Brush', 'Patrick Hand', cursive;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 18px/1.35 var(--body);
+  overflow-x: clip;
+}
+h1,
+h2 {
+  margin: 0;
+  font-family: var(--title);
+  font-weight: 400;
+  line-height: 1.02;
+}
+svg {
+  display: block;
+  overflow: visible;
+}
+button {
+  min-height: 44px;
+  padding: 4px 16px;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--wobbly);
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:hover {
+  background: #fff3c9;
+}
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

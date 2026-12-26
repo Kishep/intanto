@@ -1,0 +1,21 @@
+.doodle {
+  display: block;
+  overflow: visible;
+}
+.frameA {
+  animation: show-a 0.7s steps(1) infinite;
+}
+.frameB {
+  visibility: hidden;
+  animation: show-b 0.7s steps(1) infinite;
+}
+@keyframes show-a {
+  50% {
+    visibility: hidden;
+  }
+}
+@keyframes show-b {
+  50% {
+    visibility: visible;
+  }
+}

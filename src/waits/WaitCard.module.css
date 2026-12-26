@@ -1,0 +1,23 @@
+.card {
+  width: 200px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 3px solid var(--ink);
+  border-radius: var(--wobbly);
+  background: #fff;
+  color: var(--ink);
+  text-align: center;
+}
+.drawing {
+  width: 120px;
+  margin: 0 auto 12px;
+}
+.name {
+  margin: 0;
+  font: 400 30px/1.1 var(--title);
+  color: inherit;
+}
+.game {
+  margin: 4px 0 0;
+  font: 18px/1.2 var(--body);
+}

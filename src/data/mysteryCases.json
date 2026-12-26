@@ -1,0 +1,452 @@
+[
+  {
+    "title": {
+      "it": "Il pranzo della domenica",
+      "en": "Sunday lunch"
+    },
+    "intro": {
+      "it": "Gli spaghetti di nonna Pina sono colla: qualcuno ha spento il timer.",
+      "en": "Grandma Pina’s spaghetti have turned to glue: someone switched off the timer."
+    },
+    "confession": {
+      "it": "Il segno era del bastone! Nonno Berto confessa: «Al dente va bene per chi i denti ce li ha ancora».",
+      "en": "The mark came from the walking stick! Grandpa Berto confesses: “Al dente is fine for people who still have teeth.”"
+    },
+    "culprit": "berto",
+    "suspects": [
+      {
+        "id": "carla",
+        "name": "Carla",
+        "description": {
+          "it": "alta, mancina, borsetta",
+          "en": "tall, left-handed, handbag"
+        }
+      },
+      {
+        "id": "leo",
+        "name": "Leo",
+        "description": {
+          "it": "basso, destro, scarpe da calcio",
+          "en": "short, right-handed, football boots"
+        }
+      },
+      {
+        "id": "ugo",
+        "name": "Ugo",
+        "description": {
+          "it": "alto, destro, baffi",
+          "en": "tall, right-handed, moustache"
+        }
+      },
+      {
+        "id": "berto",
+        "name": "Berto",
+        "description": {
+          "it": "alto, mancino, bastone",
+          "en": "tall, left-handed, walking stick"
+        }
+      }
+    ],
+    "clues": [
+      {
+        "text": {
+          "it": "All’una in punto il timer ticchettava ancora: l’ha sentito tutta la tavolata.",
+          "en": "At one o’clock sharp the timer was still ticking: the whole table heard it."
+        },
+        "keyword": {
+          "it": "TIMER",
+          "en": "TIMER"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il timer stava sullo scaffale più alto, e lo sgabello era chiuso in cantina.",
+          "en": "The timer was on the highest shelf, and the stool was locked in the cellar."
+        },
+        "keyword": {
+          "it": "SCAFFALE",
+          "en": "SHELF"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Le scarpe da calcio di Leo erano sul balcone ad asciugare.",
+          "en": "Leo’s football boots were drying out on the balcony."
+        },
+        "keyword": {
+          "it": "BALCONE",
+          "en": "BALCONY"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Ugo ha portato il pane e se n’è vantato per dieci minuti.",
+          "en": "Ugo brought the bread and boasted about it for ten minutes."
+        },
+        "keyword": {
+          "it": "PANE",
+          "en": "BREAD"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Sulla manopola del timer c’è un’impronta di sugo: è una mano sinistra.",
+          "en": "There is a print in tomato sauce on the timer: it is a left hand."
+        },
+        "keyword": {
+          "it": "SINISTRA",
+          "en": "LEFT"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Chi l’ha spento non è scappato: si è seduto a tavola fischiettando.",
+          "en": "Whoever did it didn’t run away: they sat down at the table whistling."
+        },
+        "keyword": {
+          "it": "FISCHIO",
+          "en": "WHISTLE"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il cane ha visto tutto, ma parla solo in cambio di parmigiano.",
+          "en": "The dog saw everything, but will only talk in exchange for parmesan."
+        },
+        "keyword": {
+          "it": "CANE",
+          "en": "DOG"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il sale era giusto. L’unico errore era il tempo.",
+          "en": "The salt was right. The only mistake was the time."
+        },
+        "keyword": {
+          "it": "SALE",
+          "en": "SALT"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Davanti ai fornelli c’è un segno tondo, grande come una moneta.",
+          "en": "In front of the stove there is a round mark, the size of a coin."
+        },
+        "keyword": {
+          "it": "MONETA",
+          "en": "COIN"
+        },
+        "essential": true
+      }
+    ]
+  },
+  {
+    "title": {
+      "it": "La casa degli studenti",
+      "en": "The student flat"
+    },
+    "intro": {
+      "it": "I rigatoni sono rimasti in acqua mezz’ora. In quattro negano tutto.",
+      "en": "The rigatoni sat in the water for half an hour. All four deny everything."
+    },
+    "confession": {
+      "it": "Era Ines! Voleva fare una sorpresa a tutti, poi ha aperto un romanzo «solo per due pagine».",
+      "en": "It was Ines! She wanted to surprise everyone, then opened a novel “for just two pages”."
+    },
+    "culprit": "ines",
+    "suspects": [
+      {
+        "id": "marta",
+        "name": "Marta",
+        "description": {
+          "it": "rientrata alle 20, felpa rossa, occhiali",
+          "en": "home at 8 pm, red jumper, glasses"
+        }
+      },
+      {
+        "id": "dario",
+        "name": "Dario",
+        "description": {
+          "it": "a casa dalle 18, felpa rossa, raffreddato",
+          "en": "home at 6 pm, red jumper, has a cold"
+        }
+      },
+      {
+        "id": "ines",
+        "name": "Ines",
+        "description": {
+          "it": "a casa dalle 18, felpa rossa, occhiali",
+          "en": "home at 6 pm, red jumper, glasses"
+        }
+      },
+      {
+        "id": "teo",
+        "name": "Teo",
+        "description": {
+          "it": "a casa dalle 18, felpa verde, occhiali",
+          "en": "home at 6 pm, green jumper, glasses"
+        }
+      }
+    ],
+    "clues": [
+      {
+        "text": {
+          "it": "Sul frigo c’è un biglietto: «Stasera cucino io, sorpresa!». Firma illeggibile.",
+          "en": "There is a note on the fridge: “I’m cooking tonight, surprise!” Illegible signature."
+        },
+        "keyword": {
+          "it": "SORPRESA",
+          "en": "SURPRISE"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "La pasta è stata buttata alle 19:30: lo dice lo scontrino usato come sottopentola.",
+          "en": "The pasta went in at 7:30 pm: it’s written on the receipt under the pot."
+        },
+        "keyword": {
+          "it": "SCONTRINO",
+          "en": "RECEIPT"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Nel lavello ci sono quattro forchette pulite: nessuno ha assaggiato.",
+          "en": "There are four clean forks in the sink: nobody tasted it."
+        },
+        "keyword": {
+          "it": "FORCHETTA",
+          "en": "FORKS"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il vicino di sotto ha sentito ridere, poi un lungo silenzio.",
+          "en": "The neighbour downstairs heard laughter, then a long silence."
+        },
+        "keyword": {
+          "it": "SILENZIO",
+          "en": "SILENCE"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Un filo di lana rossa è rimasto impigliato nel cassetto dei mestoli.",
+          "en": "A thread of red wool got caught in the ladle drawer."
+        },
+        "keyword": {
+          "it": "LANA",
+          "en": "WOOL"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Vicino alla pentola c’è un segnalibro, ma in casa leggono tutti.",
+          "en": "There is a bookmark near the pot, but everyone here reads."
+        },
+        "keyword": {
+          "it": "LIBRO",
+          "en": "BOOK"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il basilico è stato innaffiato. Anche troppo.",
+          "en": "The basil has been watered. A bit too much."
+        },
+        "keyword": {
+          "it": "BASILICO",
+          "en": "BASIL"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il timer del forno segna ancora 00:00: nessuno l’ha mai impostato.",
+          "en": "The oven timer still says 00:00: nobody ever set it."
+        },
+        "keyword": {
+          "it": "FORNO",
+          "en": "OVEN"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Sul coperchio appannato c’è l’impronta tonda di una lente.",
+          "en": "On the steamed-up lid there is the round print of a lens."
+        },
+        "keyword": {
+          "it": "LENTE",
+          "en": "LENS"
+        },
+        "essential": true
+      }
+    ]
+  },
+  {
+    "title": {
+      "it": "Tavolo quattro",
+      "en": "Table four"
+    },
+    "intro": {
+      "it": "In trattoria le penne sono tornate in cucina: qualcuno le ha cotte due volte.",
+      "en": "At the trattoria the penne went back to the kitchen: someone cooked them twice."
+    },
+    "confession": {
+      "it": "Era Rita! «Il cliente diceva che erano crude, e il cliente ha sempre ragione». Stavolta no.",
+      "en": "It was Rita! “The customer said they were raw, and the customer is always right.” Not this time."
+    },
+    "culprit": "rita",
+    "suspects": [
+      {
+        "id": "gino",
+        "name": "Gino",
+        "description": {
+          "it": "cuoco: niente penna, mani nude, calvo",
+          "en": "cook: no pen, bare hands, bald"
+        }
+      },
+      {
+        "id": "olga",
+        "name": "Olga",
+        "description": {
+          "it": "lavapiatti: niente penna, guanti, capelli lunghi",
+          "en": "dishwasher: no pen, gloves, long hair"
+        }
+      },
+      {
+        "id": "nico",
+        "name": "Nico",
+        "description": {
+          "it": "cameriere: penna, mani nude, calvo",
+          "en": "waiter: pen, bare hands, bald"
+        }
+      },
+      {
+        "id": "rita",
+        "name": "Rita",
+        "description": {
+          "it": "cassiera: penna, mani nude, capelli lunghi",
+          "en": "cashier: pen, bare hands, long hair"
+        }
+      }
+    ],
+    "clues": [
+      {
+        "text": {
+          "it": "Il tavolo quattro aveva rimandato indietro il piatto con una smorfia.",
+          "en": "Table four had sent the plate back with a grimace."
+        },
+        "keyword": {
+          "it": "SMORFIA",
+          "en": "GRIMACE"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Sul vetro della cucina ci sono ditate nitide: chi è entrato non aveva guanti.",
+          "en": "There are clear fingerprints on the kitchen door: whoever came in wore no gloves."
+        },
+        "keyword": {
+          "it": "DITATE",
+          "en": "PRINTS"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Undici minuti, più altri undici: le penne sono state cotte due volte.",
+          "en": "Eleven minutes, plus eleven more: the penne were cooked twice."
+        },
+        "keyword": {
+          "it": "UNDICI",
+          "en": "ELEVEN"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il gatto della trattoria dormiva nella cesta del pane. È innocente.",
+          "en": "The trattoria cat was asleep in the bread basket. It is innocent."
+        },
+        "keyword": {
+          "it": "GATTO",
+          "en": "CAT"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Sulla comanda qualcuno ha aggiunto a penna: «rimettere in acqua».",
+          "en": "On the order slip someone added in pen: “back in the water”."
+        },
+        "keyword": {
+          "it": "COMANDA",
+          "en": "ORDER"
+        },
+        "essential": true
+      },
+      {
+        "text": {
+          "it": "Sul bancone c’è un caffè tiepido, bevuto a metà.",
+          "en": "There is a lukewarm coffee on the counter, half finished."
+        },
+        "keyword": {
+          "it": "TIEPIDO",
+          "en": "COFFEE"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Il mestolo è appeso al gancio sbagliato.",
+          "en": "The ladle is hanging on the wrong hook."
+        },
+        "keyword": {
+          "it": "GANCIO",
+          "en": "HOOK"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Lo sportello della cucina cigola, ma nessuno ci ha fatto caso.",
+          "en": "The kitchen door creaks, but nobody took any notice."
+        },
+        "keyword": {
+          "it": "SPORTELLO",
+          "en": "DOOR"
+        },
+        "essential": false
+      },
+      {
+        "text": {
+          "it": "Nello scolapasta è rimasto un capello lungo.",
+          "en": "One long hair was left in the colander."
+        },
+        "keyword": {
+          "it": "CAPELLO",
+          "en": "HAIR"
+        },
+        "essential": true
+      }
+    ]
+  }
+]
